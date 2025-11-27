@@ -1,0 +1,104 @@
+{
+    "collection_info": {
+      "title": "Diecast 1:64 Collections",
+      "owner": "Michael DS",
+      "total_units": 112,
+      "last_updated": "2025-11-28"
+    },
+    "inventory": [
+      {
+        "location": "Rak 1",
+        "count": 30,
+        "items": [
+          "Subaru SVX", "Delorean Alpha5", "57 Chevy",
+          "‘69 Dodge Charger 50", "‘72 Stingray Convertible", "‘82 Cadillac Seville",
+          "1956 Corvette", "‘84 Pontiac Firebird", "Humvee",
+          "McLaren Solus GT", "‘15 Mazda MX-5 Miata", "GMC Hummer EV",
+          "Custom Otto", "‘70 Plymouth Barracuda", "2018 Bentley Continental GT3",
+          "Layin’ Lowrider McDonald’s", "Ford GT40", "‘62 Corvette",
+          "‘96 Porsche Carrera", "‘71 El Camino", "Ford Mustang GTD",
+          "Automobili Pininfarina Battista", "LB-Silhouette Works GT Nissan 35GT-RR VER.2", "Mitsubishi 3000GT VR-4",
+          "Gordon Murray Automotive T.33", "Toyota Land Cruiser 80", "Porsche 904 Carrera GTS",
+          "‘84 Mustang SVO", "‘75 Jaguar F-Type Project 7", "‘69 Mercury Cougar Eliminator"
+        ]
+      },
+      {
+        "location": "Rak 2",
+        "count": 50,
+        "items": [
+          "Tesla Model S Plaid", "FIAT 500e", "Ford Mustang Dark Horse", "1966 Ford 427 Fairline", "1973 Chevy Camaro",
+          "Czinger 21C", "‘87 Audi Quattro", "‘91 Mazda MX-5 Miata", "Fast Felion", "Shelby Cobra Daytona Coupe",
+          "2016 Ford GT", "Ford Mustang Mach-E 1400", "1963 Mercedes-Benz 230 SL", "Ashton Martin Valkyrie", "Honda Civic Si",
+          "Mazda RX-7", "K.I.T.T.", "Aston Martin Vanquish", "1968 Mazda Cosmo Sport", "McLaren P1",
+          "Pagani Utopia", "Nissan Leaf Nismo RC_02", "‘85 Honda City Turbo II", "‘76 Greenwood Corvette", "CUPRA e-RACER",
+          "‘67 Shelby GT500", "Hirohata Merc", "‘92 BMW M3", "Land Rover Defender 90", "Mercedes-Benz Unimog 1300L",
+          "‘17 Ford F-150 Raptor", "Porsche 911 Carrera RS 2.7", "Gordon Murray Automotive T.50s", "Chevrolet ‘68 Camaro", "2010 Mini Cooper S Cabrio",
+          "‘96 Dodge Viper GTS", "Ford GT", "Mazda MX-5 Miata", "‘67 Austin Mini Van", "‘07 Ford Mustang",
+          "Toyota 2000GT", "‘19 Mercedes-Benz A Class", "‘96 Nissan 180SX Type X", "1997 Mitsubishi Pajero Evolution", "Chevy Silverado",
+          "Lotus Evija", "Nissan Z Proto", "‘20 Toyota Tacoma", "‘16 Bugatti Chiron", "2021 Cadillac CT5-V"
+        ]
+      },
+      {
+        "location": "Rak 3",
+        "count": 9,
+        "items": [
+          "Bugatti Veyron", "Volvo 850 Estate", "Datsun 510 Wagon", "‘69 Ford Mustang BOSS 302 Orange", "2025 Toyota Land Cruiser",
+          "Ferrari SF90 Stradale", "Porsche 935", "Volkswagen Beetle 1967", "‘64 Chevy Chevelle SS"
+        ]
+      },
+      {
+        "location": "Rak Mini GT",
+        "count": 3,
+        "items": [
+          "Nissan Skyline GT-R (R32) VeilSide Combat G-1", "Nissan LB-ER34 Super Silhouette", "Lamborghini Aventador SVJ 63"
+        ]
+      },
+      {
+        "location": "Rak KAIDO HOUSE",
+        "count": 3,
+        "items": [
+          "Nissan Skyline GT-R (R34) Kaido Works", "Nissan Skyline GT-R (R33) IMAI Racing V1", "Nissan Skyline 2000GT-R Kaido Works V1"
+        ]
+      },
+      {
+        "location": "Special Collections",
+        "sub_categories": [
+          {
+              "name": "Birthday Bouquet Charlene 2024💜",
+              "count": 6,
+              "items": ["‘16 Mercedes AMG GT3", "Toyota Supra MK4", "Audi 90 Quattro", "Mazda RX-8", "Lamborghini Countach LPI 800-4", "1966 Chevy Impala"]
+          },
+          {
+              "name": "“Tokyo Drift” Charlene Birthday Gift 2025💜",
+              "count": 1,
+              "items": ["Nissan Skyline GT-R (BNR34) Brian O’Conner"]
+          },
+          {
+              "name": "Charlene Valentine Gift 2025💜",
+              "count": 1,
+              "items": ["‘2424 Maserati Shamal"]
+          },
+          {
+              "name": "RLC ❤️‍🔥",
+              "count": 2,
+              "items": ["1993 Mazda RX-7 R1 RLC", "‘71 Porsche 911 RLC"]
+          },
+          {
+              "name": "Dad Collection",
+              "count": 4,
+              "items": ["‘21 Ford Bronco", "‘19 Jeep Gladiator", "‘14 Mercedes-Benz G-Class G 550", "‘1& Jeep Wrangler"]
+          },
+          {
+              "name": "Dynamic Duo 2️⃣",
+              "count": 2,
+              "items": ["Morris Mini", "‘67 Austin Mini Pickup"]
+          },
+          {
+              "name": "Iconic Dream Cars ⭐️",
+              "count": 1,
+              "items": ["Mattel Dream Mobile"]
+          }
+        ]
+      }
+    ]
+  }
